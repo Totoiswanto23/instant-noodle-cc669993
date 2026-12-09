@@ -12,6 +12,8 @@ ENTRY = (
     "fifteen-dollar bowl from a ramen bar."
 )
 
+# Reviser pass: gate below enforces the make.fun entry rules (length,
+# single line, one sentence) before anything is written to disk.
 # Gate (make.fun): /output/entry.txt must be UTF-8 text, 1-180 characters,
 # a single line, and not only whitespace. No trailing newline is written.
 if not 1 <= len(ENTRY) <= 180:
